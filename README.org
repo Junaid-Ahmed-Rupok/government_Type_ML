@@ -1,0 +1,19 @@
+* warning
+
+This is just a development branch. It is not guaranteed that the work of this branch will work. Cloning this branch is highly discouraged.
+
+** what it is
+
+It is an app that approaches the machine learning analysis of Government type.
+
+With a view to achieving this goal, a huge dataset was collected beforehand and was eventually handled with utmost precision for the analysis.
+
+The analysis doesn't focus on only a single ML algorithm. It undertakes 5 ML algorithms that include ensemble and tree type algorithms as well and eventually the dataset was trained with all the algorithms but the best one was selected using the cross validation technique.
+
+** build the app
+
+See [[file:BUILD-INFO.org][BUILD-INFO.org]] file for details.
+
+** license
+
+This project is licensed under the MIT license. See [[file:LICENSE.txt][LICENSE.txt]] for details.
