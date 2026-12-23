@@ -1,0 +1,345 @@
+{
+  "version": "2.0.0",
+  "features": [
+    "electoral_process_score",
+    "democracy_score",
+    "political_rights_score",
+    "press_freedom_score",
+    "rule_of_law_index",
+    "civil_liberties_score",
+    "corruption_perception_index",
+    "freedom_status",
+    "voice_accountability",
+    "government_effectiveness",
+    "inflation_rate",
+    "foreign_aid_received_pct_gdp",
+    "economic_freedom_index",
+    "internal_conflict_index",
+    "gender_equality_index",
+    "political_stability",
+    "literacy_rate",
+    "gdp_per_capita_usd",
+    "unemployment_rate",
+    "internet_penetration_rate",
+    "human_development_index",
+    "terrorism_impact_index",
+    "innovation_index",
+    "life_expectancy"
+  ],
+  "classes": [
+    "Autocracy",
+    "Democracy",
+    "Hybrid",
+    "Military",
+    "Monarchy",
+    "Communist",
+    "Theocracy"
+  ],
+  "xgb_params": {
+    "max_depth": 2,
+    "n_estimators": 400
+  },
+  "class_weights": [
+    0.5,
+    0.544732,
+    0.593467,
+    1.80787,
+    1.081156,
+    0.767425,
+    1.80787
+  ],
+  "conformal": {
+    "alpha": 0.1,
+    "thresholds": [
+      0.6387584209442139,
+      0.004494905471801758,
+      0.3363771438598633,
+      0.9441781044006348,
+      0.9150180816650391,
+      0.8343006372451782,
+      0.9682624340057373
+    ]
+  },
+  "ranges": {
+    "electoral_process_score": [
+      0.0,
+      12.0
+    ],
+    "democracy_score": [
+      -4.16,
+      10.0
+    ],
+    "political_rights_score": [
+      1.0,
+      7.0
+    ],
+    "press_freedom_score": [
+      0.0,
+      100.0
+    ],
+    "rule_of_law_index": [
+      0.0,
+      100.0
+    ],
+    "civil_liberties_score": [
+      1.0,
+      7.0
+    ],
+    "corruption_perception_index": [
+      0.0,
+      100.0
+    ],
+    "freedom_status": [
+      0.0,
+      2.0
+    ],
+    "voice_accountability": [
+      0.0,
+      100.0
+    ],
+    "government_effectiveness": [
+      0.0,
+      100.0
+    ],
+    "inflation_rate": [
+      -5.0,
+      20.38
+    ],
+    "foreign_aid_received_pct_gdp": [
+      0.0,
+      7.36
+    ],
+    "economic_freedom_index": [
+      0.0,
+      100.0
+    ],
+    "internal_conflict_index": [
+      1.0,
+      10.0
+    ],
+    "gender_equality_index": [
+      0.0,
+      1.0
+    ],
+    "political_stability": [
+      0.0,
+      100.0
+    ],
+    "literacy_rate": [
+      20.0,
+      100.0
+    ],
+    "gdp_per_capita_usd": [
+      200.0,
+      150000.0
+    ],
+    "unemployment_rate": [
+      0.0,
+      21.07
+    ],
+    "internet_penetration_rate": [
+      0.0,
+      100.0
+    ],
+    "human_development_index": [
+      0.0,
+      1.0
+    ],
+    "terrorism_impact_index": [
+      1.0,
+      10.0
+    ],
+    "innovation_index": [
+      0.0,
+      100.0
+    ],
+    "life_expectancy": [
+      45.0,
+      85.0
+    ]
+  },
+  "profiles": {
+    "Autocracy": {
+      "electoral_process_score": 2.03,
+      "democracy_score": 2.4,
+      "political_rights_score": 6.48,
+      "press_freedom_score": 74.96,
+      "rule_of_law_index": 25.25,
+      "civil_liberties_score": 6.0,
+      "corruption_perception_index": 24.83,
+      "freedom_status": 2.0,
+      "voice_accountability": 19.45,
+      "government_effectiveness": 34.34,
+      "inflation_rate": 4.81,
+      "foreign_aid_received_pct_gdp": 2.04,
+      "economic_freedom_index": 45.02,
+      "internal_conflict_index": 5.07,
+      "gender_equality_index": 0.507,
+      "political_stability": 39.42,
+      "literacy_rate": 74.06,
+      "gdp_per_capita_usd": 2900.96,
+      "unemployment_rate": 7.8,
+      "internet_penetration_rate": 46.04,
+      "human_development_index": 0.544,
+      "terrorism_impact_index": 4.0,
+      "innovation_index": 29.67,
+      "life_expectancy": 65.07
+    },
+    "Democracy": {
+      "electoral_process_score": 8.97,
+      "democracy_score": 8.56,
+      "political_rights_score": 1.53,
+      "press_freedom_score": 25.165,
+      "rule_of_law_index": 74.86500000000001,
+      "civil_liberties_score": 1.835,
+      "corruption_perception_index": 64.63,
+      "freedom_status": 0.0,
+      "voice_accountability": 69.61500000000001,
+      "government_effectiveness": 69.595,
+      "inflation_rate": 3.01,
+      "foreign_aid_received_pct_gdp": 1.01,
+      "economic_freedom_index": 65.655,
+      "internal_conflict_index": 3.04,
+      "gender_equality_index": 0.801,
+      "political_stability": 60.435,
+      "literacy_rate": 94.88,
+      "gdp_per_capita_usd": 8273.355,
+      "unemployment_rate": 6.085,
+      "internet_penetration_rate": 69.225,
+      "human_development_index": 0.748,
+      "terrorism_impact_index": 2.06,
+      "innovation_index": 49.41,
+      "life_expectancy": 75.095
+    },
+    "Hybrid": {
+      "electoral_process_score": 5.61,
+      "democracy_score": 5.49,
+      "political_rights_score": 3.995,
+      "press_freedom_score": 50.53,
+      "rule_of_law_index": 50.215,
+      "civil_liberties_score": 4.52,
+      "corruption_perception_index": 45.46,
+      "freedom_status": 1.0,
+      "voice_accountability": 19.490000000000002,
+      "government_effectiveness": 50.46,
+      "inflation_rate": 5.09,
+      "foreign_aid_received_pct_gdp": 0.92,
+      "economic_freedom_index": 44.644999999999996,
+      "internal_conflict_index": 5.005,
+      "gender_equality_index": 0.4995,
+      "political_stability": 40.84,
+      "literacy_rate": 75.34,
+      "gdp_per_capita_usd": 2934.15,
+      "unemployment_rate": 8.07,
+      "internet_penetration_rate": 46.17,
+      "human_development_index": 0.546,
+      "terrorism_impact_index": 3.96,
+      "innovation_index": 30.2,
+      "life_expectancy": 64.83500000000001
+    },
+    "Military": {
+      "electoral_process_score": 2.7,
+      "democracy_score": 2.21,
+      "political_rights_score": 6.15,
+      "press_freedom_score": 70.23,
+      "rule_of_law_index": 34.71,
+      "civil_liberties_score": 5.76,
+      "corruption_perception_index": 30.36,
+      "freedom_status": 2.0,
+      "voice_accountability": 18.76,
+      "government_effectiveness": 44.98,
+      "inflation_rate": 5.27,
+      "foreign_aid_received_pct_gdp": 2.04,
+      "economic_freedom_index": 45.36,
+      "internal_conflict_index": 5.03,
+      "gender_equality_index": 0.497,
+      "political_stability": 41.31,
+      "literacy_rate": 76.61,
+      "gdp_per_capita_usd": 2808.26,
+      "unemployment_rate": 7.88,
+      "internet_penetration_rate": 43.71,
+      "human_development_index": 0.547,
+      "terrorism_impact_index": 3.95,
+      "innovation_index": 28.68,
+      "life_expectancy": 66.67
+    },
+    "Monarchy": {
+      "electoral_process_score": 3.01,
+      "democracy_score": 3.6,
+      "political_rights_score": 5.34,
+      "press_freedom_score": 62.32,
+      "rule_of_law_index": 54.91,
+      "civil_liberties_score": 4.8,
+      "corruption_perception_index": 41.71,
+      "freedom_status": 1.0,
+      "voice_accountability": 18.89,
+      "government_effectiveness": 53.94,
+      "inflation_rate": 3.03,
+      "foreign_aid_received_pct_gdp": 1.07,
+      "economic_freedom_index": 65.26,
+      "internal_conflict_index": 3.01,
+      "gender_equality_index": 0.489,
+      "political_stability": 59.19,
+      "literacy_rate": 75.55,
+      "gdp_per_capita_usd": 6897.38,
+      "unemployment_rate": 5.9,
+      "internet_penetration_rate": 46.09,
+      "human_development_index": 0.538,
+      "terrorism_impact_index": 4.1,
+      "innovation_index": 30.21,
+      "life_expectancy": 65.64
+    },
+    "Communist": {
+      "electoral_process_score": 1.56,
+      "democracy_score": 1.8,
+      "political_rights_score": 6.79,
+      "press_freedom_score": 78.53,
+      "rule_of_law_index": 38.51,
+      "civil_liberties_score": 6.23,
+      "corruption_perception_index": 34.46,
+      "freedom_status": 2.0,
+      "voice_accountability": 20.84,
+      "government_effectiveness": 42.94,
+      "inflation_rate": 4.75,
+      "foreign_aid_received_pct_gdp": 0.97,
+      "economic_freedom_index": 44.1,
+      "internal_conflict_index": 5.03,
+      "gender_equality_index": 0.511,
+      "political_stability": 38.62,
+      "literacy_rate": 75.0,
+      "gdp_per_capita_usd": 2957.79,
+      "unemployment_rate": 8.01,
+      "internet_penetration_rate": 44.84,
+      "human_development_index": 0.542,
+      "terrorism_impact_index": 3.97,
+      "innovation_index": 29.27,
+      "life_expectancy": 64.84
+    },
+    "Theocracy": {
+      "electoral_process_score": 1.77,
+      "democracy_score": 1.51,
+      "political_rights_score": 6.529999999999999,
+      "press_freedom_score": 84.195,
+      "rule_of_law_index": 28.995,
+      "civil_liberties_score": 6.445,
+      "corruption_perception_index": 28.845,
+      "freedom_status": 2.0,
+      "voice_accountability": 19.415,
+      "government_effectiveness": 30.05,
+      "inflation_rate": 4.87,
+      "foreign_aid_received_pct_gdp": 1.0,
+      "economic_freedom_index": 46.760000000000005,
+      "internal_conflict_index": 5.575,
+      "gender_equality_index": 0.565,
+      "political_stability": 36.760000000000005,
+      "literacy_rate": 77.425,
+      "gdp_per_capita_usd": 3585.435,
+      "unemployment_rate": 7.885,
+      "internet_penetration_rate": 42.08,
+      "human_development_index": 0.517,
+      "terrorism_impact_index": 4.4399999999999995,
+      "innovation_index": 32.81,
+      "life_expectancy": 65.26
+    }
+  }
+}
