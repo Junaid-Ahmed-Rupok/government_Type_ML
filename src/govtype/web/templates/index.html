@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Government type explorer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231f6fd0' d='M1 6l7-5 7 5zM2 7h2v5H2zm5 0h2v5H7zm5 0h2v5h-2zM1 13h14v2H1z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Government type explorer</h1>
+    <p>Describe a country. The model names the regimes that fit, and says when it can't tell them apart.</p>
+    <div class="presets" role="group" aria-label="Load a typical profile">
+      <span>Load a typical</span>
+      {% for c in classes %}<button type="button" data-preset="{{ c }}">{{ c }}</button>{% endfor %}
+    </div>
+  </header>
+  <main>
+    <form id="profile" autocomplete="off">
+      {% for group, features in groups %}
+      <fieldset>
+        <legend>{{ group }}</legend>
+        {% for f in features %}
+        <div class="field">
+          <label for="{{ f.name }}">{{ f.label }}</label>
+          {% if f.is_categorical %}
+          <select id="{{ f.name }}" name="{{ f.name }}">
+            {% for c in f.choices %}<option{% if c == start[f.name] %} selected{% endif %}>{{ c }}</option>{% endfor %}
+          </select>
+          {% else %}
+          <input type="range" data-for="{{ f.name }}" aria-label="{{ f.label }} slider"
+                 min="{{ ranges[f.name][0] }}" max="{{ ranges[f.name][1] }}" step="any" value="{{ start[f.name] }}">
+          <input type="number" id="{{ f.name }}" name="{{ f.name }}" step="any" required
+                 min="{{ f.low }}" max="{{ f.high }}" value="{{ start[f.name] }}">
+          {% endif %}
+        </div>
+        {% endfor %}
+      </fieldset>
+      {% endfor %}
+    </form>
+    <aside aria-live="polite">
+      <p class="kicker" id="kicker">Most likely</p>
+      <p class="verdict" id="verdict">…</p>
+      <p id="summary"></p>
+      <h2>Probability</h2>
+      <ul class="bars" id="bars"></ul>
+      <p class="key"><i></i> in the 90% plausible set</p>
+      <h2 id="why">What drove it</h2>
+      <ul class="drivers" id="drivers"></ul>
+      <p class="error" id="error" role="alert" hidden></p>
+    </aside>
+  </main>
+  <footer>Trained on 15,000 profiles that appear to be simulated. A methods demo, not a judgement of any real state.</footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
